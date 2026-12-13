@@ -1,0 +1,12 @@
+body { font-family: Arial, sans-serif; background: #f4f6f8; color: #222; }
+main { max-width: 850px; margin: 30px auto; padding: 0 16px; }
+form, .summary { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
+input, button { padding: 8px 12px; border: 1px solid #ccc; border-radius: 6px; }
+button { cursor: pointer; margin-right: 6px; }
+.card { flex: 1; padding: 16px; border-radius: 8px; font-weight: bold; }
+.expired { background: #fde2e2; color: #a11; }
+.soon { background: #fff3cd; color: #8a6100; }
+.safe { background: #e0f5e5; color: #176b2c; }
+.error { color: #a11; }
+table { width: 100%; border-collapse: collapse; background: white; margin-top: 12px; }
+th, td { padding: 10px; border: 1px solid #ddd; text-align: left; }
