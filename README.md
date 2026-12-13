@@ -60,6 +60,13 @@ I used CodeZero (with GitHub Copilot) for the tasks below. I also used Claude fo
 ![CodeZero 1](screenshots/codezero-1.png)
 ![Validation test](screenshots/codezero-2-test.png)
 
+### 3. Debugging the validation
+- **Help:** explained why the API still saved 1.5 after the code was changed
+- **Verified:** restarted the server and sent 1.5 again, which was rejected
+- **Outcome:** learned to restart the server after backend changes
+
+![CodeZero 3](screenshots/codezero-3.png)
+
 ## Known Limitations
 - No login, so all users share one list
 - No expiry reminders or notifications
